@@ -1,0 +1,1 @@
+export const mongoDbUrl = 'mongodb+srv://root:root@book-store.oxk9x1i.mongodb.net/books-collection?retryWrites=true&w=majority&appName=book-store'
